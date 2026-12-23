@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hardworkingstudent191-sketch.github.io/sitemap.xml

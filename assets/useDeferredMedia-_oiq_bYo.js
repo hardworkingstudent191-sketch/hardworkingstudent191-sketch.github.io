@@ -1,0 +1,1 @@
+import{a as o}from"./carousel-N-fzdfZw.js";function d(){const[r,e]=o.useState(!1);return o.useEffect(()=>{if(document.readyState==="complete"){const n=window.setTimeout(()=>e(!0),0);return()=>window.clearTimeout(n)}const t=()=>e(!0);return window.addEventListener("load",t,{once:!0}),()=>window.removeEventListener("load",t)},[]),r}export{d as u};

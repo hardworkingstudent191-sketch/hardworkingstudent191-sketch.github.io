@@ -1,0 +1,1 @@
+import{a as n}from"./carousel-N-fzdfZw.js";function o(e){n.useEffect(()=>{if(!e)return;const t=document.createElement("script");return t.type="application/ld+json",t.textContent=JSON.stringify(e),document.head.appendChild(t),()=>{t.remove()}},[JSON.stringify(e)])}export{o as u};
