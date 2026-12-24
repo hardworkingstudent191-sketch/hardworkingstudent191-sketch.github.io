@@ -1,1 +1,0 @@
-import{j as i}from"./index-C2D8L_fL.js";import{a as n}from"./carousel-N-fzdfZw.js";function f({className:r="",onError:t,...e}){const[o,s]=n.useState(!1);return o?null:i.jsx("img",{...e,className:r,onError:a=>{s(!0),t?.(a)}})}export{f as I};
